@@ -13,4 +13,3 @@ on:
       - name: Log
         run: |
           echo "the workflow is running..."
-          # Add your test commands here
