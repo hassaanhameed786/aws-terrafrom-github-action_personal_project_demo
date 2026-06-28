@@ -1,0 +1,16 @@
+name: Test
+
+
+on:
+  push:
+    branches:
+      - master
+  workflow_dispatch:
+
+  job:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Log
+        run: |
+          echo "the workflow is running..."
+          # Add your test commands here
